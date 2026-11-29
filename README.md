@@ -235,6 +235,10 @@ Setup asks whether you have a home battery (you can skip it), and there's a matc
 - Windows are searched within the prices that are known. Before tomorrow's prices are published, the search only reaches the end of today.
 - Solar is a forecast. On a cloudy surprise, the window will already have been chosen.
 
+## More integrations
+
+Part of a small family of Home Assistant integrations, built the same way and made to work together: see them all at [olivergill.com/home-assistant](https://olivergill.com/home-assistant/).
+
 ## Licence
 
 MIT
